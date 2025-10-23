@@ -1,0 +1,12 @@
+{
+    "clientid": "sb-3294624a-3037-46e9-bb65-2dee8fb78d2c!b78523|aicore!b1456",
+    "clientsecret": "47798741-0cb6-464a-8f46-b2d0390fa0a2$B_ar6cwoRQ7NCwTZo4WwqK4WPadpLbzRNrOtL2V4Ov4=",
+    "url": "https://digitus-tec-dev-test-wv723wan.authentication.ap10.hana.ondemand.com",
+    "identityzone": "digitus-tec-dev-test-wv723wan",
+    "identityzoneid": "d6d39210-e135-4674-8514-4926322acddc",
+    "appname": "3294624a-3037-46e9-bb65-2dee8fb78d2c!b78523|aicore!b1456",
+    "credential-type": "binding-secret",
+    "serviceurls": {
+        "AI_API_URL": "https://api.ai.prod.ap-southeast-2.aws.ml.hana.ondemand.com"
+    }
+}
